@@ -1,0 +1,15 @@
+# Artefactos de compilacion
+build/
+*.o
+*.obj
+*.exe
+*.out
+
+# Logs temporales
+*.log
+
+# PDFs de enunciados originales
+practica1.pdf
+practica2.pdf
+practica3.pdf
+practica4.pdf

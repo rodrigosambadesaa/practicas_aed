@@ -1,0 +1,8 @@
+services:
+  aed:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: aed_practicas
+    working_dir: /app
+    command: ./build/aed_practicas
